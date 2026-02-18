@@ -1,0 +1,30 @@
+Start testing: Nov 10 00:49 UTC
+----------------------------------------------------------
+19/19 Testing: Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos
+19/19 Test: Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos
+Command: "/workspaces/taller2-codigo/build/test_parte5" "--gtest_filter=Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/taller2-codigo/build
+"Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" start time: Nov 10 00:49 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/taller2-codigo/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Retroceder
+[ RUN      ] Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos
+[       OK ] Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos (0 ms)
+[----------] 1 test from Retroceder (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" end time: Nov 10 00:49 UTC
+"Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 10 00:49 UTC

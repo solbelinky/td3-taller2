@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-g++"
+	BuildStamp="20251110-0042-Experimental"
+	Name="26c134d59944"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/g++"
+	CompilerVersion="11.3.0"
+	OSName="Linux"
+	Hostname="26c134d59944"
+	OSRelease="5.15.167.4-microsoft-standard-WSL2"
+	OSVersion="#1 SMP Tue Nov 5 00:21:55 UTC 2024"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="186"
+	ProcessorCacheSize="12288"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="2048"
+	TotalPhysicalMemory="7801"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2611.2"
+	>
+	<Testing>
+		<StartDateTime>Nov 10 00:49 UTC</StartDateTime>
+		<StartTestTime>1762735776</StartTestTime>
+		<TestList>
+			<Test>./Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos</Name>
+			<Path>.</Path>
+			<FullName>./Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos</FullName>
+			<FullCommandLine>/workspaces/taller2-codigo/build/test_parte5 "--gtest_filter=Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.100135</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/workspaces/taller2-codigo/build/test_parte5 "--gtest_filter=Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJytUU1rAkEMve+vyFEPu2vbW8FDoeKhYMvankSGcTYuQ2cTyWSV9td3P8RqoeDBd0omj5d5L0VD5KmC2noajWErXEN+YPmMO+sw5mpDQLlPHZe+4nzT+FDmpsRdzCvmKqBi1DSKO2vzvu0q08lmziULVnyEeU+B93YCWx8UBaZQoAo7LFGyyYOxe0vfVsyXkdO72TbkPJMlo2Kj2bBIS8GANZJyTFbTE9ZQHB3dgfZ7OkfHOjZeMUtW6QlrmAfe2DDMkfZemDpViKhps/tDPtf8/XeyguJjAT3WN/EzaMHry030YDSBOo6vsTJQQbm9+zi5LilFK2nJB7q8w3/5g1jKLve0ft+elsvZc5ffwM2SH6a34sw=</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Nov 10 00:49 UTC</EndDateTime>
+		<EndTestTime>1762735776</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

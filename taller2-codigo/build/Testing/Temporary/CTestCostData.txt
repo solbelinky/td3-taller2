@@ -1,0 +1,24 @@
+PunterosTest.00 4 0.137488
+PunterosTest.01 4 0.125771
+PunterosTest.02 4 0.157727
+PunterosTest.03 4 0.169265
+PunterosTest.04 4 0.146746
+test_parte2_NOT_BUILT 0 0
+test_parte3_NOT_BUILT 0 0
+test_parte4_NOT_BUILT 0 0
+test_parte5_NOT_BUILT 0 0
+ListaGenerica.01_lista_vacia 2 0.329718
+ListaGenerica.02_agregar_elementos_incrementa_la_longitud 2 0.307982
+ListaGenerica.03_puedo_acceder_a_los_elementos 2 0.147735
+ListaGenerica.04_tipo_de_datos_complejo 2 0.129386
+Borrado.01_borrar_ultimo 1 0.112648
+Borrado.02_borrar_iesimo 1 0.0705012
+Cursor.01_cursor_apunta_al_primer_elemento_agregado 1 0.237399
+Cursor.02_cursor_apunta_al_siguiente_tras_borrar 1 0.163211
+Cursor.03_avanzar_cambia_el_cursor_al_siguiente_elemento 1 0.161457
+Cursor.04_avanzar_se_mantiene_en_el_ultimo_elemento 1 0.157995
+Cursor.05_cursor_apunta_al_anterior_tras_borrar_si_no_hay_siguiente 1 0.183186
+Retroceder.01_retroceder_cambia_el_cursor_al_elemento_anterior 1 0.147084
+Retroceder.02_retroceder_se_manitene_en_el_primer_elemento 1 0.198048
+Retroceder.03_avanzar_y_retroceder_funcionan_tras_borrar_elementos 1 0.100135
+---

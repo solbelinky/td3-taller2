@@ -1,0 +1,21 @@
+# ninja log v5
+8160	8207	1762735356032388100	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	eb9fdce8ce38397a
+117	397	1762735348206925600	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e132bd5de20d1064
+8027	8084	1762735355904697600	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	f73ec4ae00f883e6
+117	397	1762735348206925600	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e132bd5de20d1064
+8096	8146	1762735355970174800	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	efb0e8d5f51b7dd4
+7981	8017	1762735355838320900	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d1ec5a1a5e70b93a
+8027	8084	1762735355904697600	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	f73ec4ae00f883e6
+8290	8393	1762735356217283800	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	8f1b06436ae2a860
+8290	8393	1762735356217283800	CMakeFiles/googletest-populate-complete	8f1b06436ae2a860
+8220	8277	1762735356101091700	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d0e1b45e40ae50a0
+8220	8277	1762735356101091700	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	d0e1b45e40ae50a0
+422	7894	1762735355717854300	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b3f58f31857a84
+7906	7972	1762735355791791400	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	39abdc87495253dc
+8096	8146	1762735355970174800	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	efb0e8d5f51b7dd4
+8290	8393	1762735356217283800	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	8f1b06436ae2a860
+8290	8393	1762735356217283800	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	8f1b06436ae2a860
+422	7894	1762735355717854300	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	52b3f58f31857a84
+7906	7972	1762735355791791400	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	39abdc87495253dc
+8160	8207	1762735356032388100	/workspaces/taller2-codigo/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	eb9fdce8ce38397a
+7981	8017	1762735355838320900	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d1ec5a1a5e70b93a
